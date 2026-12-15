@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính Sách Quyền Riêng Tư - Tạo Dáng</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0e0f13;
+      color: #e8eaed;
+      line-height: 1.65;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #161822;
+      border: 1px solid #2b2f3d;
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { color: #ffe082; font-size: 24px; margin-top: 0; }
+    h2 { color: #ffe082; font-size: 17px; margin-top: 24px; }
+    p, li { color: #d0d4dc; font-size: 15px; }
+    ul { padding-left: 20px; }
+    .meta { color: #9aa0a6; font-size: 13px; margin-bottom: 20px; }
+    .box {
+      background: #1d202d;
+      border-left: 3px solid #ffe082;
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Chính Sách Quyền Riêng Tư — Tạo Dáng</h1>
+    <div class="meta">Gói ứng dụng: com.taodang.studio · Cập nhật lần cuối: 15/12/2026</div>
+
+    <div class="box">
+      <strong>Cam kết cốt lõi:</strong> Ứng dụng <strong>Tạo Dáng</strong> xử lý hình ảnh, nhận diện khuôn mặt, tư thế và tách nét <strong>100% trực tiếp trên thiết bị của bạn (Offline)</strong>. Chúng tôi không thu thập, không tải lên máy chủ và không lưu trữ bất kỳ ảnh cá nhân nào của người dùng.
+    </div>
+
+    <h2>1. Các quyền ứng dụng sử dụng và mục đích</h2>
+    <ul>
+      <li><strong>Camera (CAMERA):</strong> Dùng để hiển thị khung ngắm chụp ảnh, căn chỉnh khung tạo dáng và chụp ảnh lưu vào thư viện của bạn.</li>
+      <li><strong>Bộ nhớ / Ảnh (Storage / Media):</strong> Dùng để lưu ảnh chụp vào thư mục <code>Pictures/TaoDang</code> và đọc ảnh bạn chủ động chọn khi dùng tính năng "Tách dáng từ ảnh".</li>
+      <li><strong>Hiển thị trên ứng dụng khác (SYSTEM_ALERT_WINDOW) &amp; Dịch vụ nền (FOREGROUND_SERVICE_SPECIAL_USE):</strong> Chỉ sử dụng khi bạn chủ động bật tính năng "Mang khung sang Cam gốc" để hiển thị đường nét hướng dẫn tạo dáng đè lên ứng dụng Camera mặc định. Ứng dụng <strong>không</strong> ghi màn hình, không đọc nội dung ứng dụng khác và tự động ẩn khi thoát Camera.</li>
+      <li><strong>Kết nối Internet (INTERNET):</strong> Dùng để tải 1 lần mô hình AI vẽ nét mã nguồn mở, cập nhật danh sách dáng mới, hiển thị quảng cáo thưởng và xử lý mua gói Pro.</li>
+    </ul>
+
+    <h2>2. Xử lý dữ liệu khuôn mặt &amp; hình ảnh</h2>
+    <p>Ứng dụng sử dụng Google ML Kit (Face Detection, Pose Detection, Selfie Segmentation) và ONNX Runtime chạy hoàn toàn cục bộ trên điện thoại để hỗ trợ lấy nét, làm mịn vùng da tự nhiên, khớp dáng và tách đường nét. Dữ liệu khuôn mặt chỉ tồn tại tạm thời trong bộ nhớ RAM lúc xử lý và được xóa ngay lập tức, không bao giờ gửi ra ngoài thiết bị.</p>
+
+    <h2>3. Dịch vụ của bên thứ ba</h2>
+    <p>Ứng dụng có thể tích hợp các dịch vụ sau của Google (tuân thủ chính sách bảo mật của Google):</p>
+    <ul>
+      <li><strong>Google AdMob:</strong> Hiển thị quảng cáo có thưởng (Rewarded Ads) khi người dùng tự nguyện chọn xem để mở khóa dáng Pro miễn phí. AdMob có thể thu thập mã quảng cáo thiết bị (Advertising ID) theo quy định của Google.</li>
+      <li><strong>Google Play Billing:</strong> Xử lý thanh toán và khôi phục gói Tạo Dáng Pro an toàn qua hệ thống Google Play. Chúng tôi không tiếp cận thông tin thẻ ngân hàng của bạn.</li>
+    </ul>
+
+    <h2>4. Quyền kiểm soát của người dùng</h2>
+    <ul>
+      <li>Bạn có thể xóa các dáng tự tạo bất cứ lúc nào ngay trong ứng dụng hoặc gỡ cài đặt ứng dụng để xóa toàn bộ dữ liệu cục bộ.</li>
+      <li>Bạn có thể thu hồi quyền Camera hoặc quyền Hiển thị trên ứng dụng khác bất cứ lúc nào trong phần Cài đặt của điện thoại Android.</li>
+    </ul>
+
+    <h2>5. Liên hệ</h2>
+    <p>Nếu có bất kỳ câu hỏi nào về quyền riêng tư, vui lòng liên hệ qua email: <strong>zhongtuhgb@gmail.com</strong></p>
+  </div>
+</body>
+</html>
