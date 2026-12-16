@@ -1,4 +1,33 @@
 {
-  "version": 3,
-  "poses": []
+  "version": 4,
+  "poses": [
+    {
+      "id": "cloud_tet_01",
+      "title": "Áo dài đỏ cầm lì xì phố ông đồ",
+      "subjectGroup": "nu",
+      "categories": [
+        "ao_dai",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 2.0,
+      "cameraTip": "Bật 2x · Giữ máy ngang ngực · Đặt mặt mẫu ở đường 1/3 trên",
+      "directorCue": "Đứng nghiêng 3/4, hai tay nâng nhẹ bao lì xì trước ngực, mỉm cười nhìn máy",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Đứng nghiêng nhẹ người ba phần tư, hai tay cầm bao lì xì ngang ngực"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Thả lỏng vai và cười thật tươi... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/cloud_tet_01.png",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/cloud_tet_01.png"
+    }
+  ]
 }
