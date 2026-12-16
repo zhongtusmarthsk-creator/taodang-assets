@@ -1,31 +1,4 @@
 {
-  "version": 2,
-  "poses": [
-    {
-      "id": "cloud_cafe_01",
-      "title": "Nghiêng đầu bên cửa sổ nắng",
-      "subjectGroup": "nu",
-      "categories": ["cafe"],
-      "isPopular": true,
-      "isPro": false,
-      "cameraTip": "Bật 2x · Đứng chéo cửa sổ lấy nắng xiên",
-      "directorCue": "Hơi nghiêng đầu về phía ánh sáng, tay đặt nhẹ lên tách trà",
-      "audioScript": [],
-      "previewWebp": "https://TEN_GITHUB_CUA_BAN.github.io/taodang-assets/previews/cloud_cafe_01.webp",
-      "overlaySvg": "https://TEN_GITHUB_CUA_BAN.github.io/taodang-assets/overlays/cloud_cafe_01.png"
-    },
-    {
-      "id": "cloud_bien_pro_01",
-      "title": "Váy trắng tung bay hoàng hôn biển",
-      "subjectGroup": "nu",
-      "categories": ["bien", "hack_chan"],
-      "isPopular": true,
-      "isPro": true,
-      "cameraTip": "Hạ máy ngang bụng · Chụp liên tiếp khi bước đi",
-      "directorCue": "Cầm nhẹ tà váy bước chậm ngang khung hình, quay nhẹ đầu mỉm cười",
-      "audioScript": [],
-      "previewWebp": "https://TEN_GITHUB_CUA_BAN.github.io/taodang-assets/previews/cloud_bien_pro_01.webp",
-      "overlaySvg": "https://TEN_GITHUB_CUA_BAN.github.io/taodang-assets/overlays/cloud_bien_pro_01.png"
-    }
-  ]
+  "version": 3,
+  "poses": []
 }
