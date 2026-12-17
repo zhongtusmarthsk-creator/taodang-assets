@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "poses": [
     {
       "id": "cloud_tet_01",
@@ -28,6 +28,711 @@
       ],
       "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/cloud_tet_01.webp",
       "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/cloud_tet_01.webp"
+    },
+    {
+      "id": "cloud_trend_01",
+      "title": "Tựa lan can thang cuốn",
+      "subjectGroup": "nu",
+      "categories": [
+        "trend",
+        "goc_cao"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đứng cao hơn mẫu 2–3 bậc thang · Chếch máy từ trên xuống",
+      "directorCue": "Tựa hai cánh tay lên tay vịn thang cuốn, cằm tựa nhẹ cánh tay, mắt nhìn lơ đãng sang trái",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Tựa nhẹ khuỷu tay lên tay vịn thang cuốn, hơi cúi người về trước"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nghiêng mặt nhìn lơ đãng sang bên trái... giữ nguyên nhé, 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_escalator_lean.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_escalator_lean.webp"
+    },
+    {
+      "id": "cloud_trend_02",
+      "title": "Gương 3 ngăn quán vintage",
+      "subjectGroup": "nu",
+      "categories": [
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Đứng chéo 45° ngang vai · Lấy cả mặt mẫu lẫn bóng phản chiếu trong gương",
+      "directorCue": "Đứng nghiêng 3/4 bên bồn rửa, hai tay cầm nhẹ quyển sổ trước bụng, quay mặt nhìn thẳng máy",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Đứng nghiêng người cạnh gương, tay cầm nhẹ quyển sổ trước bụng"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Quay mặt nhìn thẳng ống kính và mỉm cười nhẹ... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_vintage_mirror.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_vintage_mirror.webp"
+    },
+    {
+      "id": "cloud_trend_03",
+      "title": "Cầm kem dạo phố tự nhiên",
+      "subjectGroup": "nu",
+      "categories": [
+        "cafe",
+        "goc_cao"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đưa máy cao ngang trán mẫu hơi chúc xuống · Chụp góc nghiêng 3/4",
+      "directorCue": "Một tay cầm kem ốc quế đưa gần mặt, tay kia cầm điện thoại, liếc mắt sang trái tự nhiên",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Nghiêng người nhẹ như đang bước đi, đưa cây kem lên gần mặt"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nhìn chếch sang cây kem thật tự nhiên nhé... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_icecream_stroll.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_icecream_stroll.webp"
+    },
+    {
+      "id": "cloud_trend_04",
+      "title": "Ngồi vỉa hè uống trà sữa",
+      "subjectGroup": "nu",
+      "categories": [
+        "trend",
+        "goc_cao",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Chụp từ trên cao góc 45° cách mẫu 1.2m · Đặt đỉnh đầu ở đường 1/3 trên",
+      "directorCue": "Ngồi xổm gọn trên vỉa hè, hai tay nâng cốc trà sữa hút ống hút và ngước mắt nhìn thẳng ống kính",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Ngồi xổm gọn người, hai tay cầm ly trà sữa đưa lên hút nhẹ"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Ngước mắt nhìn thẳng lên ống kính... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_sidewalk_boba.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_sidewalk_boba.webp"
+    },
+    {
+      "id": "cloud_trend_05",
+      "title": "Vuốt ve cún cưng góc đỉnh đầu",
+      "subjectGroup": "nu",
+      "categories": [
+        "goc_cao"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đứng sát trước mặt mẫu · Giơ máy cao chụp thẳng từ đỉnh đầu xuống",
+      "directorCue": "Ngồi cúi người về trước, một tay cầm dây dắt, tay còn lại vuốt lưng cún và nhìn xuống cún",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Cúi người xuống vuốt nhẹ lưng cún, một tay giữ dây dắt"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nhìn xuống cún thật tự nhiên, không cần nhìn máy... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_pet_corgi_topdown.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_pet_corgi_topdown.webp"
+    },
+    {
+      "id": "cloud_trend_06",
+      "title": "Che ô phố mưa áp tay lên má",
+      "subjectGroup": "nu",
+      "categories": [
+        "trend",
+        "giau_mat"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Ngang tầm mắt · Giữ viền tán ô ở sát mép trên khung hình",
+      "directorCue": "Một tay cầm điện thoại trước ngực, tay kia áp nhẹ lên má, hơi cúi mắt nhìn xuống suy tư",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Đứng gọn dưới tán ô, một tay cầm điện thoại, tay kia áp nhẹ lên má"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Hơi cúi mắt nhìn xuống màn hình thật sâu lắng... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_rainy_umbrella_cheek.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_rainy_umbrella_cheek.webp"
+    },
+    {
+      "id": "cloud_trend_07",
+      "title": "Ngồi xổm vỉa hè (Flash đêm)",
+      "subjectGroup": "nu",
+      "categories": [
+        "trend",
+        "goc_cao"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật Flash · Chụp chếch từ trên cao 45° · Chừa 1/3 trên cho nền phố hoặc mũi xe",
+      "directorCue": "Ngồi xổm thu gọn người, một tay giơ điện thoại chếch sang trái, cằm tựa tay ngước nhìn máy",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Ngồi xổm gọn bên lề đường, đưa điện thoại chếch sang bên trái"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Tựa nhẹ má và ngước mắt nhìn thẳng ống kính... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_sidewalk_crouch_phone.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_sidewalk_crouch_phone.webp"
+    },
+    {
+      "id": "cloud_trend_08",
+      "title": "Gắp mì ăn tự nhiên tại quán",
+      "subjectGroup": "nu",
+      "categories": [
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Ngồi chéo góc bàn ngang vai mẫu · Căn bát mì ở góc dưới bên phải",
+      "directorCue": "Hơi cúi người về phía bát mì, tay cầm đũa gắp mì đưa vào miệng tự nhiên như bị chụp lén",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Hơi nghiêng người về phía bát mì, cầm đũa gắp một đũa mì lên"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Ăn thật tự nhiên không cần nhìn máy... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_eating_noodles.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_eating_noodles.webp"
+    },
+    {
+      "id": "cloud_trend_09",
+      "title": "Cận mặt đội mũ ăn xiên que",
+      "subjectGroup": "nu",
+      "categories": [
+        "cafe"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 2.0,
+      "cameraTip": "Bật 2x hoặc Chân dung · Chụp cận bán thân góc nghiêng 3/4 · Làm mờ hậu cảnh phố",
+      "directorCue": "Cầm xiên đồ ăn đưa lên ngang miệng bên trái, mắt nhìn món ăn với biểu cảm vui vẻ",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Nghiêng mặt ba phần tư, đưa xiên đồ ăn lên ngang miệng bên trái"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nhìn vào món ăn thật đáng yêu nhé... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_cap_skewer_closeup.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_cap_skewer_closeup.webp"
+    },
+    {
+      "id": "cloud_couple_01",
+      "title": "Đá chân đồng điệu lan can biển",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đứng lùi xa 3m · Đặt đường chân trời biển ở giữa khung hình",
+      "directorCue": "Hai người đứng nghiêng sang phải, cùng đá một chân về phía trước và dang tay năng động",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Cả hai xoay người sang phải, cùng giữ thăng bằng trên một chân"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Đá chân trước lên cùng lúc và cười thật tươi... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_beach_kick.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_beach_kick.webp"
+    },
+    {
+      "id": "cloud_couple_02",
+      "title": "Nhấc bổng trên bãi cát biển",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Hạ máy ngang hông · Chừa nửa trên cho bầu trời xanh rộng",
+      "directorCue": "Nam đứng vững bế bổng nữ ngang người, nữ co hai chân về sau và cả hai cười nhìn máy",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Nam đứng trụ chắc bế bổng nữ lên, nữ co nhẹ hai chân về phía sau"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Cả hai cùng nhìn ống kính cười thật rạng rỡ... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_beach_lift.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_beach_lift.webp"
+    },
+    {
+      "id": "cloud_couple_03",
+      "title": "Hôn nhau lan can, nữ co chân",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Giữ máy ngang ngực · Căn thanh lan can chạy ngang phần eo hai người",
+      "directorCue": "Hai người đứng sát đối mặt chạm môi nhẹ, nữ đứng bên trái co một chân về phía sau",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Đứng sát đối mặt bên lan can, nữ co nhẹ một chân về phía sau"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Hơi nghiêng mặt chạm nhẹ vào nhau thật tình cảm... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_railing_kiss.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_railing_kiss.webp"
+    },
+    {
+      "id": "cloud_couple_04",
+      "title": "Nam hôn má nữ nghiêng bờ kè",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đứng ngang ngực · Tận dụng đường chéo bờ kè dẫn mắt ra biển",
+      "directorCue": "Nam vòng tay ôm vai hôn má, nữ nghiêng người tựa vào nam và nhấc một chân sang phải",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Nam vòng tay ôm vai và hôn nhẹ lên má, nữ tựa người sang trái"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nữ nhấc nhẹ chân ngoài sang bên và cười tươi nhìn máy... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_cheek_kiss_lean.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_cheek_kiss_lean.webp"
+    },
+    {
+      "id": "cloud_couple_05",
+      "title": "Nam xoa đầu nữ giơ hai tay",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đứng lùi 3m · Đặt lan can ngang hông và chừa nửa trên cho bầu trời xanh",
+      "directorCue": "Nam bên trái đút 1 tay túi quần, tay kia xoa đầu nhìn nữ cười; nữ bên phải giơ 2 tay chữ V",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Nam đưa một tay sang xoa đầu nhìn nữ, nữ giơ rộng hai tay đón nắng"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Cả hai giữ nụ cười thật tự nhiên... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_pat_head_beach.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_pat_head_beach.webp"
+    },
+    {
+      "id": "cloud_couple_06",
+      "title": "Ôm chặt ngắm hoàng hôn biển",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien",
+        "giau_mat"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Ngang ngực góc nghiêng 3/4 · Căn đường chân trời cắt ngang vai hai người",
+      "directorCue": "Nam ôm eo nữ từ góc nghiêng lưng, nữ vòng hai tay qua cổ nam tựa sát thật tình cảm",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Hai bạn ôm sát vào nhau, nữ vòng hai tay qua cổ nam"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Hơi khép mắt tận hưởng gió biển thật nhẹ nhàng... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_sunset_hug.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_sunset_hug.webp"
+    },
+    {
+      "id": "cloud_couple_07",
+      "title": "Đứng bên thân cây bãi biển",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Dùng thân cây nghiêng làm viền bên phải · Chụp rộng từ đầu gối trở lên",
+      "directorCue": "Nam đứng bên trái thả lỏng tay mỉm cười; nữ đứng giữa giơ cao hai tay cười rạng rỡ",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Nam đứng bên trái thả lỏng tự nhiên, nữ đứng bên phải giơ cao hai tay"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Cùng nhìn thẳng máy cười thật tươi... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_beach_tree_cheer.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_beach_tree_cheer.webp"
+    },
+    {
+      "id": "cloud_couple_08",
+      "title": "Nam khoác vai nữ hoàng hôn",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Chụp giờ vàng ngang ngực · Đặt đường chân trời biển sau vai hai người",
+      "directorCue": "Nam đứng chếch sau vòng tay khoác vai nữ; nữ đứng sát trước nắm tay nam trước ngực cười lớn",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Nam đứng sau vòng tay khoác qua vai, nữ đưa hai tay nắm lấy tay nam trước ngực"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Cả hai cùng nhìn ống kính cười thật lớn nào... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_shoulder_wrap_sunset.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_shoulder_wrap_sunset.webp"
+    },
+    {
+      "id": "cloud_couple_09",
+      "title": "Nữ vòng tay đầu, nam chỉ tay",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Lùi xa 3m · Đặt thanh lan can ngang eo, chừa nửa trên cho bầu trời",
+      "directorCue": "Nữ bên trái vòng tay phải cong qua đầu cười tươi; nam bên phải ôm eo và chỉ tay sang nữ",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Nữ nghiêng người vòng một tay qua đầu, nam vòng tay ôm eo và chỉ tay sang nữ"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Cả hai nhìn thẳng máy cười thật tinh nghịch... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_railing_point_playful.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_railing_point_playful.webp"
+    },
+    {
+      "id": "cloud_couple_10",
+      "title": "Nhấc bổng dưới cây bãi biển",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đặt thân cây nghiêng bên trái khung hình · Lấy trọn từ chân đến ngọn tay",
+      "directorCue": "Nam đứng nghiêng bế bổng nữ nhìn lên cười; nữ co chân về sau, tay phải giơ thẳng lên trời",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Nam bế bổng nữ lên cao và ngước nhìn nữ, nữ giơ thẳng một tay lên trời"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nữ cười thật tươi nhìn ống kính nhé... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_beach_tree_lift.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_beach_tree_lift.webp"
+    },
+    {
+      "id": "cloud_couple_11",
+      "title": "Nam khoác eo, nữ giơ tay chào",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Chụp chính diện ngang ngực · Giữ thanh lan can song song nằm ngang",
+      "directorCue": "Nữ bên trái hơi bắt chéo chân giơ cao tay phải chào nắng; nam bên phải ôm eo quay nhìn nữ",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Nam vòng tay ôm eo và quay sang nhìn nữ, nữ giơ cao tay phải lên góc trên"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nữ cười rạng rỡ nhìn ống kính... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_waist_hug_wave.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_waist_hug_wave.webp"
+    },
+    {
+      "id": "cloud_couple_12",
+      "title": "Nắm tay cùng giơ cao bờ kè",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Lấy trọn từ mũi giày · Căn mép bờ kè đá ngang eo để hack chân dài",
+      "directorCue": "Hai người đứng sát nhau, cùng nắm tay giữa giơ thẳng lên trời, tay còn lại thả lỏng cười tươi",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Hai bạn đứng sát bên nhau, nắm tay giữa và giơ thẳng lên thật cao"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Cùng nhìn thẳng ống kính cười thật rạng rỡ... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_hands_up_seawall.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_hands_up_seawall.webp"
+    },
+    {
+      "id": "cloud_couple_13",
+      "title": "Giơ tay chữ V & co 1 chân",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Lùi xa 3m chụp toàn thân · Đường chân trời biển cắt ngang ngực hai người",
+      "directorCue": "Cả hai cùng giơ hai tay chữ V; nam bắt chéo một chân, nữ đứng trụ một chân và co gối chân kia",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Cả hai cùng giơ hai tay chữ V, nam chéo chân còn nữ co một chân lên"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Giữ thăng bằng và cười thật tươi nhé... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_peace_one_leg.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_peace_one_leg.webp"
+    },
+    {
+      "id": "cloud_couple_14",
+      "title": "Tựa lưng lan can, nữ cầm váy",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Chụp chính diện ngang ngực · Giữ thanh lan can trên cùng ngang eo",
+      "directorCue": "Nam bên trái tựa lưng gác nhẹ tay lên lan can; nữ bên phải nghiêng đầu cười và cầm nhẹ tà váy",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Nam tựa nhẹ vào lan can, nữ đứng sát cầm nhẹ mép tà váy kéo sang bên"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Hơi nghiêng đầu và cười thật tươi nhìn máy... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_railing_skirt_hold.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_railing_skirt_hold.webp"
+    },
+    {
+      "id": "cloud_couple_15",
+      "title": "Tựa đầu quàng khăn đôi kiểu Hàn",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đứng hơi chéo lấy lan can chạy xiên tạo chiều sâu · Chân trời ngang đỉnh đầu",
+      "directorCue": "Hai người đứng sát nhau tựa lan can, nam đút tay túi quần nghiêng đầu, nữ tựa đầu lên vai nam",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Đứng sát cạnh nhau tựa lan can, nữ nghiêng đầu tựa nhẹ lên vai nam"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Thả lỏng ánh mắt và mỉm cười thật dịu dàng... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_korean_scarf_lean.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_korean_scarf_lean.webp"
+    },
+    {
+      "id": "cloud_couple_16",
+      "title": "Nắm tay đá chân chữ V đối xứng",
+      "subjectGroup": "cap_doi",
+      "categories": [
+        "cap_doi",
+        "bien",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Lùi xa 3.5–4m để lấy trọn 2 chân đá ngang · Đường chân trời ngang vai",
+      "directorCue": "Hai người nắm chặt tay giữa làm trụ, đồng thời đá hai chân ngoài sang hai bên đối xứng cười lớn",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Nắm chặt tay giữa để giữ thăng bằng, chuẩn bị đá chân phía ngoài sang hai bên"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Đá cao chân đối xứng và cười thật lớn nào... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/pose_couple_beach_v_kick.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/overlay_couple_beach_v_kick.webp"
     }
   ]
 }
