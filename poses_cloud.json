@@ -1,6 +1,555 @@
 {
-  "version": 6,
+  "version": 7,
   "poses": [
+    {
+      "id": "nu_noel_01",
+      "title": "🎄 Mũ beret đỏ ôm 2 hộp quà Noel",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Ngang tầm mắt · Đặt cây thông bên trái khung hình lấy ánh đèn bokeh",
+      "directorCue": "Hai tay nâng 2 hộp quà áp sát hai bên má, nghiêng đầu nhắm mắt cười thật rạng rỡ",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Hai tay nâng nhẹ hộp quà áp sát hai bên má cạnh cây thông"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nghiêng đầu, nhắm mắt và cười thật tươi... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_01.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_01.webp"
+    },
+    {
+      "id": "nu_noel_02",
+      "title": "🎄 Mũ lông quay đầu cười bên cây thông",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 2.0,
+      "cameraTip": "Bật 2x hoặc Chân dung · Chụp cận bán thân · Xóa phông nhẹ đèn vàng sau lưng",
+      "directorCue": "Đứng nghiêng vai sát cây thông, quay đầu nhìn qua vai về ống kính và mỉm cười rạng rỡ",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Đứng nghiêng vai cạnh cây thông để đón ánh đèn vàng ấm"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Ngoái đầu nhìn thẳng ống kính và cười thật tươi... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_02.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_02.webp"
+    },
+    {
+      "id": "nu_noel_03",
+      "title": "🎄 Áo len trễ vai che miệng cười duyên",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "giau_mat",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Đặt cây thông chiếm 1/3 trái · Căn đôi mắt mẫu vào điểm vàng 1/3 trên",
+      "directorCue": "Ngồi gọn bên cây thông, đưa hai ống tay áo len che khéo nửa dưới mặt, mắt cười dịu dàng",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Ngồi thoải mái bên phải cây thông, kéo ống tay áo len lên gần mũi"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Che nhẹ miệng và ánh mắt cười nhìn vào ống kính... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_03.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_03.webp"
+    },
+    {
+      "id": "nu_noel_04",
+      "title": "🎄 Khăn đỏ ngồi giữa rừng thông tuyết",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "goc_cao"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Lùi 2.5m lấy trọn cả người và mũi giày · Chừa 1/3 trên cho tán thông tuyết",
+      "directorCue": "Ngồi nghiêng trên ghế thấp, duỗi chéo hai chân về góc trái, hai tay đan nhẹ trước khăn choàng nhìn xa",
+      "audioScript": [
+        {
+          "delayMs": 3000,
+          "text": "Ngồi nghiêng trên ghế gỗ, duỗi nhẹ hai chân chéo sang góc dưới bên trái"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Hai tay đan nhẹ trước khăn choàng, mắt nhìn xa mơ màng... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_04.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_04.webp"
+    },
+    {
+      "id": "nu_noel_05",
+      "title": "🎄 Váy nhung đỏ nhắm mắt cầu nguyện",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 2.0,
+      "cameraTip": "Bật 2x · Hạ nhẹ EV -1 khi chụp ánh nến/đèn nền tối · Lấy góc nghiêng 3/4",
+      "directorCue": "Đan hai bàn tay đặt gần cằm, hơi ngẩng mặt đón ánh sáng ấm, nhắm mắt cầu nguyện thật nhẹ nhàng",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Xoay góc nghiêng cạnh cây thông, đan hai bàn tay nâng lên gần cằm"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Hơi ngẩng mặt đón ánh đèn và khép mắt nhẹ nhàng... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_05.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_05.webp"
+    },
+    {
+      "id": "nu_noel_06",
+      "title": "🎄 Choàng lông trắng ngoái nhìn nhà tuyết",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Hạ máy ngang eo hơi ngước lên · Lấy trọn ngôi nhà tuyết phía sau",
+      "directorCue": "Đứng nghiêng bên cây thông tuyết, một tay khẽ giữ áo choàng lông trước ngực, ngoái đầu cười tươi",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Đứng nghiêng sát cây thông tuyết, một tay giữ nhẹ khăn choàng lông"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Quay mặt nhìn thẳng về máy và cười thật sang... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_06.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_06.webp"
+    },
+    {
+      "id": "nu_noel_07",
+      "title": "🎄 Quỳ ôm ông già Noel bên cây thông trắng",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Hạ máy ngang tầm ngực mẫu · Đặt mẫu chính giữa khung hình",
+      "directorCue": "Quỳ gọn trên thảm tuyết, hai tay ôm thú bông ông già Noel trước bụng, hơi nghiêng đầu nhìn thẳng máy",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Quỳ gọn giữa hai cây thông, hai tay ôm nhẹ ông già Noel trước bụng"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Thả lỏng vai, nghiêng nhẹ đầu và nhìn thẳng máy... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_07.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_07.webp"
+    },
+    {
+      "id": "nu_noel_08",
+      "title": "🎄 Đứng toàn thân cạnh cây thông sảnh lớn",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "goc_cao"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Hạ máy ngang bụng · Đặt mũi giày sát mép dưới để hack chân dài",
+      "directorCue": "Đứng lệch sang phải cây thông, bắt chéo nhẹ một chân, một tay xách túi giơ nhẹ ngang vai và cười tươi",
+      "audioScript": [
+        {
+          "delayMs": 3000,
+          "text": "Đứng lệch về bên phải cây thông lớn, đưa nhẹ một chân lên trước"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Một tay nâng nhẹ quai túi xách, nghiêng đầu cười tươi... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_08.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_08.webp"
+    },
+    {
+      "id": "nu_noel_09",
+      "title": "🎄 Ngước nhìn đưa tay hứng tuyết",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Đặt cây thông bên trái · Chụp góc ngang vai lấy biểu cảm ngước nhìn",
+      "directorCue": "Ngồi nghiêng sang trái, đưa bàn tay phải ngửa ra trước như đang hứng tuyết, mặt ngước nhìn lên trên",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Ngồi nghiêng bên cây thông, đưa bàn tay phải mở ngửa ra phía trước"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Ngước nhẹ mặt nhìn lên như đang đón tuyết rơi... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_09.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_09.webp"
+    },
+    {
+      "id": "nu_noel_10",
+      "title": "🎄 Ngồi ghế gỗ góc nghiêng cười nhìn cây thông",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "cafe"
+      ],
+      "isPopular": false,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đứng chéo bên ghế ngang tầm bụng · Lấy trọn dáng ngồi và cây thông",
+      "directorCue": "Ngồi mép ghế gỗ khép gọn hai gối, hai tay đặt chồng nhẹ lên đùi, quay đầu góc nghiêng cười nhìn cây thông",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Ngồi gọn ra mép ghế, hai tay đặt nhẹ lên đầu gối cho lưng thẳng"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Quay mặt sang trái nhìn cây thông và cười thật tự nhiên... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_10.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_10.webp"
+    },
+    {
+      "id": "nu_noel_11",
+      "title": "🎄 Chống cằm công chúa bên cây thông trắng",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 2.0,
+      "cameraTip": "Bật 2x · Đặt đèn led hoặc hoa làm tiền cảnh mờ phía dưới · Khóa nét vào mắt mẫu",
+      "directorCue": "Tựa khuỷu tay lên bàn, đưa bàn tay phải áp nhẹ lên má, hơi nghiêng vai nhìn thẳng ống kính dịu dàng",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Tựa nhẹ khuỷu tay lên mặt bàn, khẽ chạm các đầu ngón tay lên má"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Thả lỏng bờ vai, nhìn thẳng vào ống kính thật dịu dàng... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_11.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_11.webp"
+    },
+    {
+      "id": "nu_noel_12",
+      "title": "🎄 Nhấc chân vươn tay chạm đỉnh cây thông",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "goc_cao"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật 1x · Đứng lùi 2.5m lấy trọn từ đỉnh tay tới mũi giày · Bật Flash nhẹ nếu chụp phòng",
+      "directorCue": "Đứng trụ một chân co chân kia về sau, tay trái vươn cao chạm ngọn thông, tay phải xách hộp quà, nhắm mắt cười",
+      "audioScript": [
+        {
+          "delayMs": 3000,
+          "text": "Đứng cạnh cây thông, tay trái vươn cao chạm ngọn cây, tay phải xách hộp quà"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Co nhẹ một chân về phía sau và mỉm cười thật tinh nghịch... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_12.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_12.webp"
+    },
+    {
+      "id": "nu_noel_13",
+      "title": "🎄 Ngồi ôm gối ban đêm trước cây thông rực sáng",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Bật chế độ Đêm · Căn đỉnh ngôi sao cây thông sát mép trên · Mẫu ngồi giữa gốc cây",
+      "directorCue": "Ngồi thu gọn hai chân trước cây thông đèn vàng, khoanh tay ôm vai ấm áp và nhìn chếch sang phải suy tư",
+      "audioScript": [
+        {
+          "delayMs": 3000,
+          "text": "Ngồi gọn trước gốc cây thông, khoanh hai tay ôm nhẹ vai giữ ấm"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Hơi nghiêng mặt nhìn sang bên phải thật sâu lắng... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_13.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_13.webp"
+    },
+    {
+      "id": "nu_noel_14",
+      "title": "🎄 Áp hai tay lên má nền tuyết đỏ",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 2.0,
+      "cameraTip": "Bật 2x · Chụp cận ngang tầm mắt · Để cành thông trang trí làm viền bên trái",
+      "directorCue": "Ngồi hơi chồm người về trước, chống khuỷu tay lên đùi và áp cả hai bàn tay ôm gọn hai bên má nhìn thẳng máy",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Hơi cúi người về trước, đưa hai bàn tay áp nhẹ lên hai bên má"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nhìn thẳng ống kính thật dễ thương nhé... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_14.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_14.webp"
+    },
+    {
+      "id": "nu_noel_15",
+      "title": "🎄 Quay lưng giơ tay trang trí cây thông",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "giau_mat"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Đứng chếch sau lưng mẫu 45° · Bắt trọn góc nghiêng mặt khi đang treo đồ",
+      "directorCue": "Đứng quay lưng 3/4 về phía máy, giơ hai tay lên chỉnh quả châu trên cây thông thật tự nhiên",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Đứng quay lưng hướng về cây thông, đưa hai tay lên chạm nhẹ quả châu"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Giữ góc mặt nghiêng tự nhiên như đang trang trí cây... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_15.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_15.webp"
+    },
+    {
+      "id": "nu_noel_16",
+      "title": "🎄 Mũ lông trắng kéo nơ hộp quà Noel",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Đưa máy cao hơn tầm mắt mẫu 15° chúc nhẹ xuống · Lấy trọn hộp quà đỏ",
+      "directorCue": "Ngồi trên thảm cạnh cây thông, một tay giữ hộp quà, tay kia kéo nhẹ dây ruy băng và ngước nhìn máy cười rạng rỡ",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Ngồi gọn cạnh cây thông, một tay giữ hộp quà, tay kia kéo nhẹ dây nơ lên"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Ngước mặt nhìn ống kính cười thật rạng rỡ... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nu_noel_16.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nu_noel_16.webp"
+    },
+    {
+      "id": "nam_noel_01",
+      "title": "🎄 Nam ngồi ghế cầm hộp quà & người tuyết",
+      "subjectGroup": "nam",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.5,
+      "cameraTip": "Bật 1.5x · Giữ máy ngang ngực · Đặt cây thông làm nền chính giữa sau lưng",
+      "directorCue": "Ngồi tựa ghế thoải mái gác nhẹ chân, tay phải cầm hộp quà nhỏ, tay trái nâng người tuyết nhìn máy mỉm cười",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Ngồi tựa lưng thoải mái trên ghế, hai tay cầm hộp quà và người tuyết hai bên"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Hơi nghiêng đầu nhìn thẳng ống kính cười nhẹ... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nam_noel_01.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nam_noel_01.webp"
+    },
+    {
+      "id": "nam_noel_02",
+      "title": "🎄 Nam quàng khăn đỏ cầm cốc cacao nóng",
+      "subjectGroup": "nam",
+      "categories": [
+        "noel",
+        "trend",
+        "cafe"
+      ],
+      "isPopular": true,
+      "isPro": true,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 2.0,
+      "cameraTip": "Bật 2x hoặc Chân dung · Đặt cây thông bên trái khung hình · Chụp ngang tầm mắt",
+      "directorCue": "Ngồi hơi nghiêng người trên ghế sofa, hai tay ôm gọn cốc cacao nóng ngang ngực, mỉm cười ấm áp nhìn máy",
+      "audioScript": [
+        {
+          "delayMs": 2800,
+          "text": "Ngồi nghiêng nhẹ trên sofa, hai tay nâng cốc cacao nóng trước ngực"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Thả lỏng vai và mỉm cười thật ấm áp nhìn máy... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/nam_noel_02.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/nam_noel_02.webp"
+    },
+    {
+      "id": "selfie_noel_01",
+      "title": "🎄 Bờm tuần lộc chụp gương Noel",
+      "subjectGroup": "nu",
+      "categories": [
+        "noel",
+        "selfie",
+        "trend"
+      ],
+      "isPopular": true,
+      "isPro": false,
+      "orientation": "portrait",
+      "cameraLens": "back",
+      "recommendedZoom": 1.0,
+      "cameraTip": "Cam sau soi gương · Căn khung gương cân đối · Chừa góc trái gương thấy cây thông",
+      "directorCue": "Đứng trước gương toàn thân, hai tay cầm điện thoại ngang vai không che mặt, nghiêng đầu cười nhẹ",
+      "audioScript": [
+        {
+          "delayMs": 2600,
+          "text": "Đứng gọn trước gương để thấy cả cây thông phía sau, nâng máy ngang vai"
+        },
+        {
+          "delayMs": 2000,
+          "text": "Nghiêng nhẹ đầu và mỉm cười nhìn vào gương... 3, 2, 1"
+        }
+      ],
+      "previewWebp": "https://zhongtusmarthsk-creator.github.io/taodang-assets/previews/selfie_noel_01.webp",
+      "overlaySvg": "https://zhongtusmarthsk-creator.github.io/taodang-assets/overlays/selfie_noel_01.webp"
+    },
     {
       "id": "cloud_tet_01",
       "title": "Áo dài đỏ cầm lì xì phố ông đồ",
